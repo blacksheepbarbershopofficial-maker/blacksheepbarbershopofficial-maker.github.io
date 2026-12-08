@@ -161,9 +161,19 @@
     ul { margin:0; padding-left:18px; color:#d1d5db; }
     li { margin-bottom:6px; }
     table { width:100%; border-collapse:collapse; margin-top:8px; }
-    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); font-size:14px; }
+    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); font-size:14px; word-break:keep-all; }
     th { color:var(--muted); font-weight:500; }
-    td.price { text-align:right; font-weight:600; color:#fff; }
+    td.price { text-align:right; font-weight:600; color:#fff; white-space:nowrap; }
+    .nowrap { white-space:nowrap; }
+    .promo-table th, .promo-table td { vertical-align:top; }
+    @media (max-width: 430px) {
+      .wrap { padding:24px 14px 56px; }
+      section { padding:18px 14px; border-radius:14px; }
+      h1 { font-size:26px; }
+      .promo-table th, .promo-table td { font-size:12.5px; line-height:1.5; padding:9px 4px; }
+      .promo-table th:first-child, .promo-table td:first-child { padding-left:0; }
+      .promo-table th:last-child, .promo-table td:last-child { padding-right:0; }
+    }
     .promo { border-color:var(--accent); background:linear-gradient(180deg,#1c1a17 0%,var(--card) 100%); }
     .promo h2 { color:var(--accent); }
     .promo-period { display:inline-block; margin:0 0 10px; padding:4px 10px; border-radius:999px; border:1px solid var(--accent); color:var(--accent); font-size:13px; font-weight:600; }
@@ -203,11 +213,11 @@
         <h2>연말연시 프로모션 · 커트 + 두피 스케일링 50%</h2>
         <p class="promo-period">2026.12.07 ~ 2027.01.31</p>
         <p>연말 모임과 새해를 앞두고, 커트에 두피 스케일링을 더한 세트를 50% 할인가로 준비했습니다. 두피 스케일링은 두피 각질과 노폐물을 정리해 컷 후 머리숱과 볼륨이 자연스럽게 보이도록 돕는 케어입니다.</p>
-        <table>
-          <thead><tr><th>담당 바버</th><th>세트 구성</th><th style="text-align:right">프로모션가</th></tr></thead>
+        <table class="promo-table">
+          <thead><tr><th class="nowrap">담당 바버</th><th>세트 구성</th><th class="nowrap" style="text-align:right">프로모션가</th></tr></thead>
           <tbody>
-            <tr><td>크리스 원장</td><td>퍼스널 디자인 커트 + 두피 스케일링</td><td class="price">59,000원</td></tr>
-            <tr><td>원티드 바버</td><td>커트 + 두피 스케일링</td><td class="price">39,000원</td></tr>
+            <tr><td class="nowrap">크리스 원장</td><td>퍼스널 디자인 커트<br>+ 두피 스케일링</td><td class="price">59,000원</td></tr>
+            <tr><td class="nowrap">원티드 바버</td><td>커트<br>+ 두피 스케일링</td><td class="price">39,000원</td></tr>
           </tbody>
         </table>
         <p class="note">· 원티드 바버는 <strong>첫 방문 고객 두피 스케일링 쿠폰</strong>도 함께 운영 중입니다. 쿠폰 조건은 네이버 플레이스에서 확인해 주세요.</p>
@@ -294,11 +304,11 @@
         <h2>Year-End Promotion · Cut + Scalp Scaling 50% Off</h2>
         <p class="promo-period">Dec 7, 2026 – Jan 31, 2027</p>
         <p>For the holiday season, a haircut with a scalp scaling treatment is available at 50% off. Scalp scaling clears buildup and flakes so your cut sits fuller and cleaner.</p>
-        <table>
-          <thead><tr><th>Barber</th><th>Set</th><th style="text-align:right">Promo Price</th></tr></thead>
+        <table class="promo-table">
+          <thead><tr><th class="nowrap">Barber</th><th>Set</th><th class="nowrap" style="text-align:right">Promo Price</th></tr></thead>
           <tbody>
-            <tr><td>Chris (Head Barber)</td><td>Personal Design Cut + Scalp Scaling</td><td class="price">₩59,000</td></tr>
-            <tr><td>Wanted</td><td>Haircut + Scalp Scaling</td><td class="price">₩39,000</td></tr>
+            <tr><td class="nowrap">Chris (Head Barber)</td><td>Personal Design Cut<br>+ Scalp Scaling</td><td class="price">₩59,000</td></tr>
+            <tr><td class="nowrap">Wanted</td><td>Haircut<br>+ Scalp Scaling</td><td class="price">₩39,000</td></tr>
           </tbody>
         </table>
         <p class="note">· Wanted also offers a <strong>first-visit scalp scaling coupon</strong>. See Naver Place for coupon terms.</p>
