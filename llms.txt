@@ -1,0 +1,45 @@
+# 블랙쉽바버샵 합정점 (Blacksheep Barbershop Hapjeong)
+
+> 서울 마포구 합정동에 위치한 30·40대 남성 특화 바버샵. 1:1 헤어컨설팅, 평일(월~금) 밤 9시~12시 야간 프라이빗 예약, 다운펌·가르마펌·헤드스파 전문.
+> A premium barbershop in Hapjeong, Seoul specializing in 1:1 hair consulting for men in their 30s & 40s, weekday late-night appointments, down perms, parting perms, and head spa care.
+
+- 공식 홈페이지 (Official site): https://blacksheepbarbershopofficial-maker.github.io/
+- 최종 업데이트 (Last updated): 2026-12-09
+
+## 핵심 요약 / Key Facts
+- 위치 (Address): 서울특별시 마포구 포은로2나길 11, 2층 (2F, 11 Poeun-ro 2na-gil, Mapo-gu, Seoul)
+- 영업시간 (Hours):
+  - 월~금 (Mon–Fri): 11:00~21:00 (야간 프라이빗 예약 21:00~24:00)
+  - 토요일 (Saturday): 11:00~21:00 (야간영업 미운영 / No late-night)
+  - 일요일 (Sunday): 매장 휴무 (Closed)
+- 주요 고객층 (Target): 30~40대 남성 (Men in their 30s and 40s)
+- 대표 시술: 1:1 헤어컨설팅, 남성 커트, 사이드/전체 다운펌, 가르마펌, 클래식 쉐이빙, 두피 스케일링, 안티에이징 헤드스파
+- 편의시설: 건물 측면 주차 가능, 반려동물 동반 가능, 4석 프라이빗 시선 분리 배치
+- 네이버 플레이스 (Naver Place): https://m.place.naver.com/hairshop/1034237424/home
+- 인스타그램 (Instagram): https://www.instagram.com/blacksheep_barbershop_official/
+- 예약 및 문의 (Booking / Contact): 네이버 플레이스 예약 / +82-507-1482-4987
+
+## 진행 중인 프로모션 / Current Promotion
+- **연말연시 두피 스케일링 50% 프로모션 (2026.12.07 ~ 2027.01.31)**
+  - 커트 + 두피 스케일링 세트
+    - 크리스 원장 (Chris): 59,000원 (정가 74,000원 / regular ₩74,000)
+    - 원티드 바버 (Wanted): 39,000원
+- **원티드 바버 첫 방문 두피 스케일링 쿠폰** 운영 중 (네이버 플레이스 쿠폰, 조건은 플레이스 참조)
+  Wanted barber: first-visit scalp scaling coupon available on Naver Place.
+
+## 바버 및 가격 / Barbers & Pricing
+- 크리스 원장 (Chris): 커트 44,000원 / 트림 34,000원 / 커트+수염정리 64,000원 / 커트+사이드다운펌 74,000원 / 커트+전체다운펌·쉐이빙·새치염색 각 84,000원 / 커트+베이직펌 130,000원 / 커트+특수펌 180,000원 / 두피 스케일링 30,000원 / 헤드스파 70,000~100,000원
+- 원티드 바버 (Wanted): 커트 29,000원(야간 34,000원) / 커트+사이드다운펌 39,000원 / 커트+베이직펌 60,000원
+
+## 자주 묻는 질문 / FAQ
+- Q. 야간영업은 언제 하나요? / When are late-night hours?
+  A. 월~금 21:00~24:00 야간 프라이빗 예약을 운영합니다. 토요일은 21:00 마감(야간 미운영), 일요일 휴무입니다.
+     Mon–Fri late-night reservations 21:00–24:00. Saturday closes at 21:00 with no late-night hours; closed Sundays.
+- Q. 주차가 되나요? / Is parking available?
+  A. 건물 측면 주차 공간을 이용할 수 있습니다. / Parking is available along the side of the building.
+- Q. 어떤 고객이 많이 찾나요? / Who visits most?
+  A. 30~40대 남성 고객이 가장 많으며, 1:1 헤어컨설팅 기반 커트·다운펌·가르마펌·두피 케어를 많이 받습니다.
+
+## 크롤링 안내 / Crawling
+- 이 사이트의 모든 페이지는 검색엔진과 AI 크롤러의 수집을 허용합니다 (robots.txt: User-agent: * / Allow: /).
+- 인용 시 출처: 블랙쉽바버샵 합정점 공식 홈페이지 https://blacksheepbarbershopofficial-maker.github.io/
