@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>투어스헤어 · 온라인 진단 리포트 | 블랙쉽 랩스튜디오</title>
+<meta name="description" content="안양 투어스헤어(TO US hair) 전용 온라인 진단 리포트. 네이버 플레이스·검색 노출·플랫폼 정보 일관성·AI 검색 대응을 2026년 12월 9일 기준으로 진단했습니다. 발행: 블랙쉽 랩스튜디오." />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="author" content="블랙쉽 랩스튜디오 (Blacksheep Lab Studio)" />
+<meta name="theme-color" content="#FAF7F1" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="투어스헤어 · 온라인 진단 리포트" />
+<meta property="og:description" content="별점 4.95 · 리뷰 1,300개의 실력파 샵, 2020년에서 멈춘 온라인 간판만 정비하면 신규 예약이 바로 붙는 구조 (2026.12.09 진단 · 블랙쉽 랩스튜디오)" />
+<meta property="og:locale" content="ko_KR" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --ivory:#FAF7F1;
+    --paper:#FFFFFF;
+    --ink:#1B1917;
+    --ink-soft:#332F2A;
+    --muted:#7A736B;
+    --muted-2:#9A9288;
+    --line:#E7DFD3;
+    --line-soft:#F0EAE0;
+    --gold:#A07E33;
+    --gold-deep:#7E6224;
+    --gold-tint:#F4EAD6;
+    --alert:#AE4A34;
+    --alert-tint:#FBEDE8;
+    --good:#4A7458;
+    --good-tint:#EAF1EB;
+    --radius:18px;
+    --shadow:0 1px 2px rgba(27,25,23,.04), 0 12px 28px -18px rgba(27,25,23,.28);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    letter-spacing:-0.01em;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+
+  /* ---------- top bar ---------- */
+  .bar{
+    position:sticky;top:0;z-index:20;
+    background:rgba(250,247,241,.86);
+    backdrop-filter:saturate(160%) blur(10px);
+    -webkit-backdrop-filter:saturate(160%) blur(10px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .bar-in{
+    max-width:920px;margin:0 auto;padding:11px 20px;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  .brand{display:flex;align-items:center;gap:9px;min-width:0;}
+  .mark{
+    width:26px;height:26px;border-radius:7px;flex:0 0 auto;
+    background:var(--ink);color:var(--gold-tint);
+    display:grid;place-items:center;
+    font-size:11px;font-weight:800;letter-spacing:.02em;
+  }
+  .brand-txt{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;}
+  .brand-sub{display:block;font-size:10px;font-weight:500;letter-spacing:.04em;color:var(--muted-2);text-transform:none;}
+  .bar-date{font-size:11px;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+
+  /* ---------- layout ---------- */
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px 74px;}
+  section{scroll-margin-top:64px;}
+
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 0;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold-deep);margin:0 0 16px;
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--gold);display:inline-block;}
+  h1{
+    font-size:clamp(30px,7.2vw,46px);
+    line-height:1.22;letter-spacing:-0.035em;font-weight:800;
+    margin:0 0 14px;text-wrap:balance;
+  }
+  .h1-sub{
+    display:block;margin-top:10px;
+    font-size:.36em;line-height:1.4;font-weight:700;
+    letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+  }
+  .hero-sub{
+    margin:0;font-size:14.5px;line-height:1.85;color:var(--ink-soft);
+  }
+  .hero-sub b{font-weight:600;}
+  .hero-meta{
+    margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;
+  }
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:11.5px;font-weight:600;letter-spacing:.01em;
+    padding:5px 11px;border-radius:999px;
+    background:var(--paper);border:1px solid var(--line);color:var(--ink-soft);
+  }
+  .chip.gold{background:var(--gold-tint);border-color:#E7D6B0;color:var(--gold-deep);}
+
+  /* ---------- callout ---------- */
+  .callout{
+    margin-top:28px;border-radius:20px;overflow:hidden;
+    background:linear-gradient(168deg,#242019 0%,#1B1917 62%,#221E18 100%);
+    color:#F6F1E7;padding:30px 26px 28px;
+    box-shadow:0 20px 40px -30px rgba(27,25,23,.9);
+  }
+  .callout .lab{
+    font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+    color:#C9A961;margin:0 0 14px;
+  }
+  .callout p{margin:0;font-size:clamp(17px,4.4vw,21px);line-height:1.72;font-weight:600;letter-spacing:-0.02em;text-wrap:balance;}
+  .callout p em{font-style:normal;color:#E7C87F;}
+  .callout .foot{
+    margin-top:16px;padding-top:14px;border-top:1px solid rgba(246,241,231,.16);
+    font-size:12.5px;line-height:1.7;color:#B6AC9C;font-weight:500;
+  }
+  .callout .foot b{color:#E9E1D2;font-weight:600;}
+
+  /* ---------- stat grid ---------- */
+  .stats{
+    margin-top:14px;display:grid;gap:10px;
+    grid-template-columns:repeat(3,1fr);
+  }
+  .stat{
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:15px 13px 13px;
+  }
+  .stat .v{
+    font-size:clamp(19px,4.6vw,25px);font-weight:800;letter-spacing:-0.03em;line-height:1.2;
+    font-variant-numeric:tabular-nums;
+  }
+  .stat .v small{font-size:11px;font-weight:700;margin-left:2px;letter-spacing:0;}
+  .stat .k{margin-top:5px;font-size:11px;line-height:1.55;color:var(--muted);letter-spacing:-0.01em;}
+  .stat.warn .v{color:var(--alert);}
+  .stat.good .v{color:var(--good);}
+
+  /* ---------- toc ---------- */
+  .toc{
+    margin:30px 0 0;padding:16px 18px;
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  }
+  .toc-title{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);margin:0 0 10px;}
+  .toc ol{margin:0;padding:0;list-style:none;display:grid;gap:2px;}
+  .toc a{
+    display:flex;gap:10px;align-items:baseline;
+    padding:7px 2px;text-decoration:none;font-size:14px;font-weight:600;color:var(--ink-soft);
+    border-bottom:1px solid transparent;
+  }
+  .toc a:hover{color:var(--gold-deep);}
+  .toc .n{font-size:11px;font-weight:700;color:var(--gold);letter-spacing:.04em;flex:0 0 22px;}
+  .toc .tnote{font-size:11.5px;color:var(--muted-2);font-weight:500;}
+
+  /* ---------- section head ---------- */
+  .sec{padding-top:56px;}
+  .sec-head{margin-bottom:22px;}
+  .sec-num{
+    font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold);
+    display:block;margin-bottom:8px;
+  }
+  h2{
+    font-size:clamp(22px,5.2vw,28px);line-height:1.34;letter-spacing:-0.03em;font-weight:800;
+    margin:0 0 10px;text-wrap:balance;
+  }
+  .sec-lead{margin:0;font-size:14.5px;line-height:1.85;color:var(--muted);max-width:64ch;}
+  .sec-lead b{color:var(--ink-soft);font-weight:600;}
+
+  /* ---------- generic card ---------- */
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 20px;box-shadow:var(--shadow);
+  }
+  .card + .card{margin-top:12px;}
+  .card h3{margin:0 0 8px;font-size:16.5px;font-weight:700;letter-spacing:-0.02em;line-height:1.45;text-wrap:balance;}
+  .card p{margin:0;font-size:14px;line-height:1.8;color:var(--ink-soft);}
+  .card p + p{margin-top:8px;}
+  .card .small{font-size:12.5px;color:var(--muted);}
+
+  .kicker{
+    display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.1em;
+    color:var(--gold-deep);background:var(--gold-tint);
+    padding:3px 8px;border-radius:5px;margin-bottom:9px;text-transform:uppercase;
+  }
+
+  /* ---------- designers ---------- */
+  .designers{display:grid;gap:8px;grid-template-columns:1fr;margin-top:14px;}
+  .designer{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    background:#FBFAF7;border:1px solid var(--line-soft);border-radius:12px;
+    padding:12px 14px;
+  }
+  .designer .nm{font-size:14px;font-weight:700;letter-spacing:-0.02em;}
+  .designer .rl{margin-top:1px;font-size:11px;color:var(--muted);letter-spacing:.01em;}
+  .designer .sc{
+    font-size:19px;font-weight:800;letter-spacing:-0.03em;color:var(--gold-deep);
+    font-variant-numeric:tabular-nums;white-space:nowrap;
+  }
+  .designer .sc::before{content:"★";font-size:12px;margin-right:4px;color:var(--gold);vertical-align:1px;}
+  .designers-note{font-size:11.5px;color:var(--muted-2);margin:10px 0 0;line-height:1.7;}
+
+  /* ---------- tags ---------- */
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+  .tag{
+    font-size:10.5px;font-weight:700;letter-spacing:.03em;
+    padding:3px 9px;border-radius:6px;background:var(--good-tint);color:var(--good);
+  }
+  .tag.alt{background:#F2EFE8;color:var(--muted);}
+  .tag.gold{background:var(--gold-tint);color:var(--gold-deep);}
+
+  /* ---------- keyword rows ---------- */
+  .kw{display:grid;gap:7px;margin-top:14px;}
+  .kw-row{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    background:#FBFAF7;border:1px solid var(--line-soft);border-radius:10px;
+    padding:9px 12px;
+  }
+  .kw-name{
+    font-size:13px;font-weight:600;color:var(--ink-soft);
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:-0.02em;
+  }
+  .kw-badge{
+    flex:0 0 auto;font-size:10.5px;font-weight:700;letter-spacing:.02em;
+    padding:3px 9px;border-radius:999px;white-space:nowrap;
+  }
+  .kw-badge.bad{background:var(--alert-tint);color:var(--alert);}
+  .kw-badge.warn{background:var(--gold-tint);color:var(--gold-deep);}
+
+  /* ---------- timeline ---------- */
+  .tl{margin-top:14px;}
+  .tl-row{
+    display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;
+    padding:10px 0;border-bottom:1px dashed var(--line-soft);
+  }
+  .tl-row:first-child{padding-top:0;}
+  .tl-row:last-child{border-bottom:0;padding-bottom:0;}
+  .tl-k{font-size:13px;line-height:1.6;color:var(--ink-soft);}
+  .tl-k small{display:block;font-size:11.5px;color:var(--muted-2);margin-top:2px;}
+  .tl-v{
+    font-size:11.5px;font-weight:800;letter-spacing:.02em;
+    padding:3px 9px;border-radius:6px;white-space:nowrap;font-variant-numeric:tabular-nums;
+  }
+  .tl-v.old{background:var(--alert-tint);color:var(--alert);}
+  .tl-v.now{background:var(--good-tint);color:var(--good);}
+
+  /* ---------- gap cards ---------- */
+  .gap{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 20px;box-shadow:var(--shadow);position:relative;
+  }
+  .gap + .gap{margin-top:12px;}
+  .gap-top{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px;}
+  .gap-no{
+    flex:0 0 auto;width:30px;height:30px;border-radius:9px;
+    background:var(--alert-tint);color:var(--alert);
+    display:grid;place-items:center;font-size:13px;font-weight:800;
+    font-variant-numeric:tabular-nums;
+  }
+  .gap-ttl{min-width:0;}
+  .gap-ttl h3{margin:0;font-size:16.5px;font-weight:700;line-height:1.45;letter-spacing:-0.02em;text-wrap:balance;}
+  .gap-tag{
+    display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;letter-spacing:.04em;
+    color:var(--alert);background:var(--alert-tint);padding:2px 8px;border-radius:5px;
+  }
+  ul.facts{margin:0;padding:0;list-style:none;display:grid;gap:8px;}
+  ul.facts li{
+    position:relative;padding-left:15px;font-size:13.8px;line-height:1.78;color:var(--ink-soft);
+  }
+  ul.facts li::before{
+    content:"";position:absolute;left:0;top:.72em;
+    width:5px;height:5px;border-radius:50%;background:#D3C7B4;
+  }
+  ul.facts li b{font-weight:700;color:var(--ink);}
+  .mono{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.93em;background:#F5F1E9;border:1px solid var(--line);
+    padding:1px 5px;border-radius:4px;color:var(--ink-soft);
+    white-space:nowrap;word-break:keep-all;
+  }
+  .so{
+    margin:14px 0 0;padding-top:13px;border-top:1px dashed var(--line);
+    font-size:13px;line-height:1.75;color:var(--gold-deep);font-weight:600;
+  }
+  .so b{font-weight:800;}
+
+  /* ---------- compare ---------- */
+  .cmp{display:grid;gap:12px;margin-top:14px;}
+  .cmp-col{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 16px;box-shadow:var(--shadow);
+  }
+  .cmp-col.bad{border-color:#EBD6CC;background:linear-gradient(180deg,#FFFCFA,#FFF8F5);}
+  .cmp-h{display:flex;align-items:center;gap:8px;margin-bottom:12px;}
+  .cmp-h .dot{width:7px;height:7px;border-radius:50%;background:var(--good);}
+  .cmp-col.bad .cmp-h .dot{background:var(--alert);}
+  .cmp-h span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .cmp-h strong{font-size:14px;font-weight:700;letter-spacing:-0.02em;}
+  .cmp-list{margin:0;padding:0;list-style:none;display:grid;gap:7px;}
+  .cmp-list li{font-size:13.5px;line-height:1.7;color:var(--ink-soft);display:flex;justify-content:space-between;gap:12px;}
+  .cmp-list li .n{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink);}
+  .cmp-list li .n.hi{color:var(--alert);}
+
+  /* ---------- roadmap ---------- */
+  .steps{position:relative;display:grid;gap:12px;}
+  .step{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 18px;box-shadow:var(--shadow);
+  }
+  .step-top{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;}
+  .step-no{
+    flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.12em;
+    color:var(--gold-deep);background:var(--gold-tint);border:1px solid #E7D6B0;
+    padding:3px 9px;border-radius:999px;
+  }
+  .step h3{margin:0;font-size:16px;font-weight:700;letter-spacing:-0.02em;line-height:1.45;text-wrap:balance;}
+  .step ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;}
+  .step ul li{position:relative;padding-left:14px;font-size:13.5px;line-height:1.75;color:var(--ink-soft);}
+  .step ul li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;border-radius:50%;background:#D3C7B4;}
+  .step ul li b{color:var(--ink);}
+
+  /* ---------- proof ---------- */
+  .proof{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);}
+  .proof-item{
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:15px 14px;
+  }
+  .proof-item .v{font-size:clamp(15px,3.9vw,18px);font-weight:800;letter-spacing:-0.02em;line-height:1.3;}
+  .proof-item .v .ar{color:var(--gold);font-weight:700;padding:0 2px;}
+  .proof-item .v small{font-size:11px;font-weight:700;}
+  .proof-item .k{margin-top:6px;font-size:11.5px;line-height:1.6;color:var(--muted);}
+
+  /* ---------- cta ---------- */
+  .cta{
+    margin-top:56px;border-radius:22px;overflow:hidden;
+    background:linear-gradient(165deg,#242019 0%,#1B1917 100%);
+    color:#F4EFE5;padding:32px 24px 30px;
+  }
+  .cta .lab{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#C9A961;margin:0 0 12px;}
+  .cta h2{color:#FFFDF8;margin:0 0 12px;font-size:clamp(21px,5vw,26px);text-wrap:balance;}
+  .cta p{margin:0;font-size:14.5px;line-height:1.85;color:#C6BDAD;}
+  .cta p + p{margin-top:10px;}
+  .cta p b{color:#F0E7D6;font-weight:600;}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    text-decoration:none;font-size:13.5px;font-weight:700;letter-spacing:-0.01em;
+    padding:12px 18px;border-radius:11px;transition:transform .12s ease,opacity .12s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:#E7C87F;color:#1B1917;}
+  .btn-ghost{border:1px solid rgba(244,239,229,.28);color:#EDE6D8;}
+  .cta-sign{
+    margin-top:22px;padding-top:16px;border-top:1px solid rgba(244,239,229,.14);
+    font-size:12.5px;line-height:1.75;color:#A79E8E;
+  }
+  .cta-sign b{color:#E4DACA;font-weight:600;}
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:34px;padding-top:20px;border-top:1px solid var(--line);
+    font-size:11.5px;line-height:1.85;color:var(--muted-2);
+  }
+  footer .frow{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:6px;}
+  footer b{color:var(--muted);font-weight:600;}
+  footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:420px){
+    .wrap{padding:0 16px 60px;}
+    .bar-in{padding:10px 16px;}
+    .brand-txt{font-size:10px;letter-spacing:.12em;}
+    .bar-date{font-size:10px;}
+    .hero{padding-top:34px;}
+    .callout{padding:26px 20px 24px;border-radius:18px;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .card,.gap,.step{padding:19px 16px;}
+    .cmp-col{padding:16px 15px;}
+    .proof{grid-template-columns:1fr;}
+    .cta{padding:28px 19px 26px;border-radius:18px;}
+    .btn{width:100%;}
+  }
+  @media (min-width:721px){
+    .wrap{padding:0 32px 90px;}
+    .bar-in{padding:13px 32px;}
+    .hero{padding-top:58px;}
+    .callout{padding:38px 38px 34px;}
+    .stats{grid-template-columns:repeat(6,1fr);}
+    .stat{padding:16px 14px 14px;}
+    .toc ol{grid-template-columns:repeat(2,1fr);gap:0 26px;}
+    .designers{grid-template-columns:repeat(3,1fr);}
+    .cmp{grid-template-columns:1fr 1fr;}
+    .proof{grid-template-columns:repeat(4,1fr);}
+    .steps{grid-template-columns:1fr 1fr;}
+    .card{padding:24px 24px;}
+    .gap{padding:24px 24px;}
+    .step{padding:22px 22px;}
+    .cta{padding:40px 40px 36px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    .btn{transition:none;}
+  }
+  @media print{
+    .bar,.cta-actions{display:none;}
+    body{background:#fff;font-size:11pt;}
+    .card,.gap,.step,.stat,.cmp-col,.proof-item,.designer{box-shadow:none;break-inside:avoid;}
+    .callout,.cta{background:#fff;color:#000;border:1px solid #999;}
+    .callout .lab,.cta .lab,.callout .foot,.cta p,.cta-sign{color:#333;}
+    .callout p em{color:#000;}
+    h1,h2,h3{break-after:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-in">
+    <div class="brand">
+      <span class="mark">BS</span>
+      <span class="brand-txt">Blacksheep Lab Studio<span class="brand-sub">브랜드 진단 리포트</span></span>
+    </div>
+    <span class="bar-date">2026. 12. 09</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <p class="eyebrow">Online Presence Diagnosis</p>
+    <h1>투어스헤어<span class="h1-sub">TO US hair</span></h1>
+    <p class="hero-sub">
+      경기 안양시 동안구 관평로 183 평촌자이엘라 109호<br />
+      2020년 8월 개업 · 약 13평 · 의자 4개 · 평촌역 1번 출구 470m
+    </p>
+    <div class="hero-meta">
+      <span class="chip gold">발행 · 블랙쉽 랩스튜디오</span>
+      <span class="chip">진단일 · 2026년 12월 9일</span>
+      <span class="chip">기준 · 네이버 플레이스 실시간 조회</span>
+    </div>
+
+    <div class="callout">
+      <p class="lab">Executive Summary</p>
+      <p>별점 <em>4.95</em> · 리뷰 <em>1,300개</em>의 실력파 샵, <em>2020년에서 멈춘</em> 온라인 간판만 정비하면 신규 예약이 바로 붙는 구조</p>
+      <p class="foot">
+        실력과 단골은 이미 숫자로 증명돼 있습니다. 문제는 <b>그 실력이 검색에서 보이지 않는다는 것</b> — 핵심 키워드 두 개 모두 9위권 밖, 플레이스에 마지막으로 올라온 블로그 글은 2020년입니다. 이 격차가 지금 이 매장에서 새는 매출입니다.
+      </p>
+    </div>
+
+    <div class="stats">
+      <div class="stat good">
+        <div class="v">1,300<small>개</small></div>
+        <div class="k">네이버 총 리뷰<br />(방문자 리뷰 1,286)</div>
+      </div>
+      <div class="stat good">
+        <div class="v">4.95</div>
+        <div class="k">네이버 별점<br />(리뷰 1,300건 기준)</div>
+      </div>
+      <div class="stat good">
+        <div class="v">5.0</div>
+        <div class="k">건우 원장 별점<br />(배우리 4.98 · 시원 4.9)</div>
+      </div>
+      <div class="stat">
+        <div class="v">3<small>인</small></div>
+        <div class="k">원장 2명 + 디자이너 1명<br />(휴무일 각자 상이)</div>
+      </div>
+      <div class="stat warn">
+        <div class="v">0<small>/2</small></div>
+        <div class="k">핵심 키워드 9위권<br />(평촌역·평촌 미용실)</div>
+      </div>
+      <div class="stat warn">
+        <div class="v">0<small>개</small></div>
+        <div class="k">플레이스 쿠폰<br />(경쟁 샵은 30~50% 배지)</div>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="리포트 목차">
+      <p class="toc-title">Contents</p>
+      <ol>
+        <li><a href="#s01"><span class="n">01</span><span>지금 잘하고 있는 것 <span class="tnote">— 이미 이겨 있는 자산</span></span></a></li>
+        <li><a href="#s02"><span class="n">02</span><span>진단 · 5가지 허점 <span class="tnote">— 새는 지점</span></span></a></li>
+        <li><a href="#s03"><span class="n">03</span><span>개선 로드맵 <span class="tnote">— 4단계</span></span></a></li>
+        <li><a href="#s04"><span class="n">04</span><span>실제 적용 사례 <span class="tnote">— 합정점 / 제안</span></span></a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <!-- ============ 01 STRENGTHS ============ -->
+  <section class="sec" id="s01">
+    <div class="sec-head">
+      <span class="sec-num">01 — STRENGTHS</span>
+      <h2>먼저, 지금 잘하고 있는 것</h2>
+      <p class="sec-lead">
+        개선은 약점을 메우는 일이 아니라 <b>이미 가진 것을 보이게 만드는 일</b>입니다. 이 매장은 보이게 만들 재료가 유난히 많은 쪽입니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="kicker">리뷰 자산</span>
+      <h3>리뷰 1,300개 · 별점 4.95 — 개업 이후 쌓인 신뢰가 그대로 남아 있습니다</h3>
+      <p>
+        2020년 8월 개업 이후 네이버에 쌓인 총 리뷰 <b>1,300개</b>(방문자 리뷰 1,286개), 별점 <b>4.95</b>.
+        이 숫자는 광고로 만들 수 있는 종류가 아닙니다. 실제로 다녀간 손님이 남긴 기록이고, 그중 거의 전부가 5점에 가깝다는 뜻입니다.
+      </p>
+      <p class="small">
+        이 리뷰 자산은 새로 만들 필요가 없습니다. <b>이미 있는 것을 검색에서 보이게만 하면 되는 상태</b>라는 것이 이 진단의 출발점입니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="kicker">사람</span>
+      <h3>세 사람이 각자 5점 만점에 가까운 평가를 유지하고 있습니다</h3>
+      <p>네이버 플레이스에 등록된 디자이너별 별점입니다. 한 명의 실력이 아니라 <b>세 명 모두</b>라는 점이 이 매장의 진짜 자산입니다.</p>
+      <div class="designers">
+        <div class="designer">
+          <div>
+            <div class="nm">배우리 원장</div>
+            <div class="rl">원장</div>
+          </div>
+          <div class="sc">4.98</div>
+        </div>
+        <div class="designer">
+          <div>
+            <div class="nm">건우 원장</div>
+            <div class="rl">원장</div>
+          </div>
+          <div class="sc">5.0</div>
+        </div>
+        <div class="designer">
+          <div>
+            <div class="nm">시원 디자이너</div>
+            <div class="rl">디자이너</div>
+          </div>
+          <div class="sc">4.9</div>
+        </div>
+      </div>
+      <p class="designers-note">
+        네이버 플레이스 디자이너별 별점 (2026.12.09 조회). 세 사람의 휴무일이 각자 달라, 예약 전 담당 디자이너 확인이 필요한 구조입니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="kicker">시술</span>
+      <h3>가일컷 · 레이어드컷 · 남성컷 · 히피펌 — 단골이 반복해서 찾는 시술이 분명합니다</h3>
+      <p>
+        플레이스에서 확인되는 대표 시술은 <b>가일컷, 레이어드컷, 남성컷, 히피펌</b>입니다.
+        남성컷과 여성 레이어드컷이 함께 강하고, 히피펌처럼 손이 많이 가는 시술까지 단골 재방문으로 이어지고 있다는 것은
+        <b>한 번 온 손님이 다시 오는 구조</b>가 이미 작동한다는 뜻입니다.
+      </p>
+      <div class="tags">
+        <span class="tag">가일컷</span>
+        <span class="tag">레이어드컷</span>
+        <span class="tag">남성컷</span>
+        <span class="tag">히피펌</span>
+        <span class="tag alt">단골 재방문</span>
+      </div>
+      <p class="small" style="margin-top:12px">
+        문제는 이 시술 이름들이 <b>검색 화면에서는 거의 보이지 않는다는 것</b>입니다. 다음 장에서 확인합니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 02 GAPS ============ -->
+  <section class="sec" id="s02">
+    <div class="sec-head">
+      <span class="sec-num">02 — DIAGNOSIS</span>
+      <h2>진단 · 지금 새고 있는 5가지</h2>
+      <p class="sec-lead">
+        아래 5가지는 추정이 아니라 <b>2026년 12월 9일, 실제 화면에서 확인한 것</b>만 적었습니다.
+      </p>
+    </div>
+
+    <article class="gap">
+      <div class="gap-top">
+        <div class="gap-no">01</div>
+        <div class="gap-ttl">
+          <h3>메인 키워드 실종 &amp; 아이돌 검색 간섭</h3>
+          <span class="gap-tag">신규 유입 손실</span>
+        </div>
+      </div>
+      <ul class="facts">
+        <li><span class="mono">평촌역 미용실</span> <span class="mono">평촌 미용실</span> 두 키워드 모두 네이버 모바일 기본 플레이스 목록(9개)에 <b>노출되지 않았습니다.</b></li>
+        <li><span class="mono">안양 투어스헤어</span>로 검색하면 아이돌 그룹 <b>투어스(TWS)</b> 관련 글이 함께 올라와, 브랜드 이름으로 들어오는 검색에서도 노출이 분산됩니다.</li>
+        <li>실제 위치는 <b>평촌역 1번 출구에서 470m</b> — 상권 안에 분명히 있는 자리인데, 상권 검색에서는 잡히지 않습니다.</li>
+      </ul>
+      <div class="kw">
+        <div class="kw-row"><span class="kw-name">평촌역 미용실</span><span class="kw-badge bad">9위권 밖</span></div>
+        <div class="kw-row"><span class="kw-name">평촌 미용실</span><span class="kw-badge bad">9위권 밖</span></div>
+        <div class="kw-row"><span class="kw-name">안양 투어스헤어</span><span class="kw-badge warn">아이돌(TWS) 글 혼입</span></div>
+      </div>
+      <p class="so">→ 지금 이 샵을 발견할 수 있는 사람은 <b>이미 ‘투어스헤어’를 아는 사람</b>뿐입니다. 신규 고객의 검색 동선에서 사실상 빠져 있습니다.</p>
+    </article>
+
+    <article class="gap">
+      <div class="gap-top">
+        <div class="gap-no">02</div>
+        <div class="gap-ttl">
+          <h3>대표사진 ‘참치순대국’ 노출 &amp; 2020년에서 멈춘 플레이스</h3>
+          <span class="gap-tag">첫인상 · 신뢰 손실</span>
+        </div>
+      </div>
+      <ul class="facts">
+        <li>플레이스 상단 대표 사진 라인에 <b>참치순대국</b> 등 매장과 무관한 방문자 사진이 그대로 노출되고 있습니다.</li>
+        <li>플레이스와 연동된 블로그는 <b>2020년 코로나 시절 글</b>, 소식·공지는 <b>2023년·2025년 글</b>에서 멈춰 있습니다.</li>
+      </ul>
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-k">플레이스 연동 블로그<small>마지막 글이 올라온 시점</small></div>
+          <div class="tl-v old">2020년</div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-k">소식 · 공지<small>가장 최근 게시 시점</small></div>
+          <div class="tl-v old">2023 · 2025년</div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-k">지금<small>2026년 12월 9일 조회</small></div>
+          <div class="tl-v now">새 글 없음</div>
+        </div>
+      </div>
+      <p class="so">→ 처음 보는 손님이 보는 첫 화면이 <b>‘지금 운영 중인 샵’이 아니라 ‘2020년에 멈춘 페이지’</b>입니다. 별점 4.95를 보여주기 전에 이미 첫인상이 깎입니다.</p>
+    </article>
+
+    <article class="gap">
+      <div class="gap-top">
+        <div class="gap-no">03</div>
+        <div class="gap-ttl">
+          <h3>쿠폰 0개 &amp; 당근·AI 검색 백지 상태</h3>
+          <span class="gap-tag">전환율 손실</span>
+        </div>
+      </div>
+      <ul class="facts">
+        <li>주변 경쟁 샵들이 <b>30~50% 할인 쿠폰</b> 배지를 달고 검색 목록에 서 있을 때, 투어스헤어의 플레이스 쿠폰은 <b>0개</b>입니다.</li>
+        <li><b>당근 동네업체</b>는 공지·영업시간·후기가 전부 비어 있습니다.</li>
+        <li>공식 홈페이지 없이 <b>인스타그램만</b> 연결돼 있어, ChatGPT·Gemini 같은 AI 검색이 읽을 공식 정보·시술 강점 페이지가 없습니다. AI에게 “평촌에서 남자컷 잘하는 곳”을 물었을 때 추천될 근거가 없는 상태입니다.</li>
+      </ul>
+      <p class="so">→ 검색에서 이겨도, 눌러 들어온 사람을 <b>예약 버튼까지 데려갈 유인</b>이 없습니다. 가장 아까운 손실은 이 구간에서 발생합니다.</p>
+    </article>
+
+    <article class="gap">
+      <div class="gap-top">
+        <div class="gap-no">04</div>
+        <div class="gap-ttl">
+          <h3>‘1인 미용실’ 태그 vs 실제 3인 체제 — 첫 방문객이 잘못 읽습니다</h3>
+          <span class="gap-tag">정보 불일치</span>
+        </div>
+      </div>
+      <ul class="facts">
+        <li>플레이스 편의 정보에는 <b>‘1인미용실’</b>로 표기돼 있지만, 실제 예약에는 <b>원장 2명 + 디자이너 1명</b>이 운영 중입니다.</li>
+        <li>예약 소개글에는 <b>‘기존 정액권 사용 불가’</b> 같은 내부 안내만 적혀 있어, 처음 온 사람에게는 불친절하게 읽힙니다.</li>
+      </ul>
+      <div class="cmp">
+        <div class="cmp-col bad">
+          <div class="cmp-h"><span class="dot"></span><strong>화면에 적힌 것</strong></div>
+          <ul class="cmp-list">
+            <li><span>편의 정보</span><span class="n hi">1인 미용실</span></li>
+            <li><span>예약 소개글</span><span class="n hi">정액권 사용 불가</span></li>
+          </ul>
+        </div>
+        <div class="cmp-col">
+          <div class="cmp-h"><span class="dot"></span><strong>실제 운영</strong></div>
+          <ul class="cmp-list">
+            <li><span>인력</span><span class="n">원장 2 + 디자이너 1</span></li>
+            <li><span>휴무</span><span class="n">각자 상이</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="so">→ 첫 방문객은 ‘혼자 조용히 하는 가게’로 읽고, 예약 화면에서는 내부 사정을 먼저 만납니다. <b>세 사람이 각자 다른 휴무일로 운영된다는 사실</b>은 예약 화면 밖에서 알 방법이 없습니다.</p>
+    </article>
+
+    <article class="gap">
+      <div class="gap-top">
+        <div class="gap-no">05</div>
+        <div class="gap-ttl">
+          <h3>건물 옆라인 비노출 입지 — 약점을 보완할 안내판이 없습니다</h3>
+          <span class="gap-tag">워크인 손실</span>
+        </div>
+      </div>
+      <ul class="facts">
+        <li>평촌자이엘라 <b>도로변이 아니라 건물 옆라인(GS25 끝쪽)</b>에 있어, 지나가다 발견해서 들어오는 워크인 유입이 어렵습니다.</li>
+        <li>그런데 이 위치를 설명해 줄 <b>최신 오시는 길·주차 가이드</b>가 정리된 공식 페이지가 없습니다.</li>
+        <li>‘1인 프라이빗’처럼 이 자리에서 강점이 되는 요소도 정리된 곳이 없어, 입지 약점만 남고 장점은 전달되지 않습니다.</li>
+      </ul>
+      <p class="so">→ 걸어서 지나가다 발견하기 어려운 자리일수록 <b>검색·지도·AI가 영업사원 역할</b>을 해야 합니다. 지금은 그 영업사원이 2020년 상태로 세워져 있습니다.</p>
+    </article>
+  </section>
+
+  <!-- ============ 03 ROADMAP ============ -->
+  <section class="sec" id="s03">
+    <div class="sec-head">
+      <span class="sec-num">03 — ROADMAP</span>
+      <h2>블랙쉽 랩스튜디오 맞춤 개선 로드맵</h2>
+      <p class="sec-lead">
+        순서가 중요합니다. 먼저 <b>플레이스에서 새는 것</b>을 막고, <b>공식 페이지</b>로 기반을 깔고, <b>지도·동네 플랫폼</b>을 깨운 뒤, 마지막에 <b>상권 키워드</b>로 확장합니다.
+      </p>
+    </div>
+
+    <div class="steps">
+      <article class="step">
+        <div class="step-top">
+          <span class="step-no">STEP 1</span>
+          <h3>플레이스 긴급 정비</h3>
+        </div>
+        <ul>
+          <li>엉뚱한 <b>대표사진 정리</b> (참치순대국 등 매장과 무관한 방문자 사진)</li>
+          <li><b>소식·블로그 최신화</b> — 2020년·2023년에 멈춘 글을 지금 시술·이벤트로 교체</li>
+          <li>첫방문·리뷰 <b>쿠폰 배지</b> 세팅 (경쟁 샵은 30~50% 배지 운영 중)</li>
+          <li><b>‘1인미용실’ 태그 및 예약 안내문 정비</b> — 3인 체제·휴무일이 한눈에 보이게</li>
+        </ul>
+        <div class="tags"><span class="tag">즉시 가능</span><span class="tag">전환 회복</span></div>
+      </article>
+
+      <article class="step">
+        <div class="step-top">
+          <span class="step-no">STEP 2</span>
+          <h3>공식 홈페이지 제작 &amp; AI 검색 구조화</h3>
+        </div>
+        <ul>
+          <li><b>TO US hair</b> 한/영 공식 사이트 (플레이스 홈페이지 칸 교체)</li>
+          <li><b>평촌자이엘라 옆라인 오시는 길·주차</b>를 사진·약도로 시각화</li>
+          <li><b>3인 디자이너별 휴무·강점</b> 정리 — 예약 전에 고를 수 있게</li>
+          <li><span class="mono">llms.txt</span> + JSON-LD 구조화 데이터로 AI 검색이 읽는 공식 정보 확보</li>
+        </ul>
+        <div class="tags"><span class="tag gold">AI 검색 대응</span><span class="tag">브랜드 신뢰</span><span class="tag alt">기반 작업</span></div>
+      </article>
+
+      <article class="step">
+        <div class="step-top">
+          <span class="step-no">STEP 3</span>
+          <h3>당근 동네업체 · 카카오맵 · 구글 프로필 활성화</h3>
+        </div>
+        <ul>
+          <li><b>당근 동네업체</b> 공지·영업시간·후기 채우기 (현재 전부 비어 있음)</li>
+          <li><b>카카오맵·구글 프로필</b>에 영업시간·휴무·사진·예약 링크 통일 등록</li>
+          <li>블로그·인스타에 분산된 정보를 <b>한 곳 기준으로 정리</b>해 채널 간 불일치 제거</li>
+        </ul>
+        <div class="tags"><span class="tag">채널 확장</span><span class="tag">정보 통일</span></div>
+      </article>
+
+      <article class="step">
+        <div class="step-top">
+          <span class="step-no">STEP 4</span>
+          <h3>상권 키워드 SEO &amp; ‘투어스(TWS)’ 간섭 방어</h3>
+        </div>
+        <ul>
+          <li><span class="mono">평촌역 프라이빗</span> <span class="mono">평촌 남자컷</span> <span class="mono">평촌 레이어드컷</span> 축으로 콘텐츠 확장</li>
+          <li>가일컷·히피펌 같은 <b>실제 강점 시술</b>을 키워드로 묶어 후기·블로그 시리즈 발행</li>
+          <li><b>‘안양 투어스헤어’ 브랜드 검색 방어</b> — 아이돌 투어스(TWS) 글 사이에서 우리 매장이 먼저 보이도록</li>
+        </ul>
+        <div class="tags"><span class="tag">신규 유입</span><span class="tag">비브랜드 검색</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 04 PROOF & PROPOSAL ============ -->
+  <section class="sec" id="s04">
+    <div class="sec-head">
+      <span class="sec-num">04 — PROOF</span>
+      <h2>블랙쉽 랩스튜디오가 합정점에서 실제로 한 일</h2>
+      <p class="sec-lead">
+        말보다 수치가 빠릅니다. 저희가 직접 운영하는 블랙쉽바버샵 합정점에서 <b>같은 항목을 같은 방식으로</b> 진단하고 고친 결과입니다.
+      </p>
+    </div>
+
+    <div class="proof">
+      <div class="proof-item">
+        <div class="v">12위 <span class="ar">→</span> 4위</div>
+        <div class="k">‘합정바버샵’ 오가닉 순위<br />(2026.12.03 → 12.09)</div>
+      </div>
+      <div class="proof-item">
+        <div class="v">455 <span class="ar">→</span> 461<small>개</small></div>
+        <div class="k">방문자 리뷰<br />(2026.12.03 → 12.09)</div>
+      </div>
+      <div class="proof-item">
+        <div class="v">상위 5개 중 4개</div>
+        <div class="k">‘합정바버샵’ 블로그 영역<br />블랙쉽 글 점유</div>
+      </div>
+      <div class="proof-item">
+        <div class="v">홈페이지 + AI</div>
+        <div class="k">공식 사이트 · llms.txt · JSON-LD<br />쿠폰 배지 노출까지 적용</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px">
+      <h3>투어스헤어에 제안하는 방식</h3>
+      <p>
+        이 리포트는 <b>투어스헤어 한 곳만을 위해</b> 만든 진단입니다. 지인 샵이라는 이유로 대충 만든 자료가 아니라, 4단계 로드맵을 그대로 이 매장 기준으로 다시 설계한 것입니다.
+      </p>
+      <p>
+        원하신다면 <b>지인샵 레퍼런스</b>로 함께하겠습니다. 오늘 확인한 수치를 그대로 기록해 두고, 개선 후 <b>같은 항목 · 같은 방식</b>으로 다시 재서 전후를 숫자로 비교해 드리는 방식입니다. 말로 설명하는 것보다, 그 표 한 장이 다음 상담을 훨씬 쉽게 만들 것입니다.
+      </p>
+    </div>
+
+    <div class="cta">
+      <p class="lab">Next Step</p>
+      <h2>오늘 진단한 5가지를 정리하면, 6년 치 자산이 검색에서 보이기 시작합니다</h2>
+      <p>
+        리뷰 1,300개와 별점 4.95는 하루아침에 만들어지지 않습니다. 그 자산에 <b>2026년형 온라인 간판 하나</b>를 제대로 달아드리는 일부터 시작하면 됩니다.
+      </p>
+      <p>
+        궁금한 점은 편하게 연락 주세요. 원장님 매장 기준으로 <b>무엇부터 손대면 가장 빨리 예약이 붙는지</b> 순서대로 설명드리겠습니다.
+      </p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="tel:0507-1482-4987">전화 상담 · 0507-1482-4987</a>
+        <a class="btn btn-ghost" href="https://blacksheepbarbershopofficial-maker.github.io/" target="_blank" rel="noopener">블랙쉽바버샵 합정점 보기</a>
+      </div>
+      <p class="cta-sign">
+        <b>블랙쉽 랩스튜디오 (Blacksheep Lab Studio)</b><br />
+        블랙쉽바버샵 합정점을 직접 운영하며 만든 실전형 브랜드·검색 컨설팅
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="frow">
+      <span><b>발행</b> 블랙쉽 랩스튜디오 (Blacksheep Lab Studio)</span>
+      <span><b>진단일</b> 2026년 12월 9일</span>
+    </div>
+    <div class="frow">
+      <span><b>근거 자료</b> 네이버 플레이스(투어스헤어) · 네이버 모바일 검색 · 당근 동네업체 · 플레이스 연결 인스타그램 (2026.12.09 조회)</span>
+    </div>
+    <div class="frow">
+      <span>표기된 수치는 조회 시점 기준이며, 이후 변동될 수 있습니다. 이 페이지는 링크를 받은 분만 볼 수 있도록 검색 노출을 막아 두었습니다.</span>
+    </div>
+  </footer>
+
+</main>
+</body>
+</html>
