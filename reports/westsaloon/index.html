@@ -222,7 +222,7 @@
   /* ---------- prices ---------- */
   .prices{
     margin-top:13px;border:1px solid var(--line);border-radius:12px;overflow:hidden;
-    background:var(--paper);
+    background:var(--paper);max-width:520px;
   }
   .price{
     display:flex;align-items:center;justify-content:space-between;gap:12px;
@@ -436,7 +436,9 @@
     .stats{grid-template-columns:repeat(2,1fr);}
     .card,.gap,.step{padding:19px 16px;}
     .cmp-col{padding:16px 15px;}
-    .proof{grid-template-columns:1fr;}
+    .proof{grid-template-columns:repeat(2,1fr);}
+    .proof-item{padding:13px 12px;}
+    .proof-item .k{font-size:11px;}
     .cta{padding:28px 19px 26px;border-radius:18px;}
     .btn{width:100%;}
   }
@@ -667,8 +669,8 @@
       <h3>망원역 2번 출구 662m · 매장 앞 주차 — 검색으로 답을 줄 수 있는 조건을 갖고 있습니다</h3>
       <p>
         차로 오는 손님이 매장을 고를 때 가장 먼저 확인하는 것이 <b>주차</b>입니다. 이 매장은 매장 앞 주차가 가능하고,
-        망원역 2번 출구에서 662m 거리입니다. 약 9평에 의자 2개인 작은 매장이라 두 바버가 손님 한 분씩 집중해서 볼 수 있다는 점도
-        단골이 붙는 이유로 리뷰에 반복해서 등장합니다.
+        망원역 2번 출구에서 662m 거리입니다. 약 9평에 의자 2개인 작은 매장이라 두 바버가 손님 한 분씩 집중해서 볼 수 있는 구조이고,
+        실제 리뷰에는 샴푸실에서의 힐링 만족도가 반복해서 등장합니다.
       </p>
       <p class="small">
         그런데 이 조건은 지금 <b>플레이스 상세 안에만</b> 있습니다. <span class="mono">망원바버샵 주차</span>를 검색하는 사람에게
@@ -703,7 +705,7 @@
       </div>
       <ul class="facts">
         <li><span class="mono">망원바버샵</span> 검색에서 이 매장은 <b>오가닉 5위, 전체 6번째</b>. 초기 노출된 6곳 가운데 <b>마지막 자리</b>입니다.</li>
-        <li>위 다섯 곳 중 <b>세 곳이 21시, 한 곳이 23시 마감</b>입니다. 웨스트살룬은 <b>20시 마감</b>이라, 저녁 8시가 넘으면 같은 목록에서 혼자 ‘영업 종료’로 보입니다.</li>
+        <li>위 다섯 곳은 <b>네 곳이 21시, 한 곳이 23시 마감</b>입니다. 웨스트살룬은 <b>20시 마감</b>이라, 저녁 8시가 넘으면 같은 목록에서 혼자 ‘영업 종료’로 보입니다.</li>
         <li>5위 <b>더버튼바버샵 마포구청점</b>은 쿠폰 배지를 달고 있습니다. 웨스트살룬은 <b>쿠폰 0개</b> — 목록에서 눈에 띄는 요소가 하나 적습니다.</li>
         <li>1위 자리는 광고(할리갈리바버샵)가 차지합니다. 즉 <b>광고 없이 오가닉으로만 올라갈 수 있는 자리는 2위부터</b>입니다.</li>
       </ul>
@@ -889,7 +891,7 @@
         </div>
         <ul>
           <li><b>West Saloon</b> 한/영 공식 사이트 (플레이스 홈페이지 칸 교체)</li>
-          <li><b>매장 앞 무료주차 · 망원역 2번 출구 662m 오시는 길</b>을 사진과 약도로 정리</li>
+          <li><b>매장 앞 주차 · 망원역 2번 출구 662m 오시는 길</b>을 사진과 약도로 정리</li>
           <li><b>최신 가격 · 멤버십 안내</b> 한 페이지에 고정</li>
           <li><span class="mono">llms.txt</span> + JSON-LD 구조화 데이터로 AI 검색이 읽는 공식 정보 확보</li>
         </ul>
@@ -916,7 +918,7 @@
         </div>
         <ul>
           <li><b>구글 비즈니스 프로필 · 카카오맵</b>에 영업시간·가격·사진·예약 링크 통일 등록</li>
-          <li>영문 정보(가격·주차·오시는 길)를 정리해 <span class="mono">망원바버샵 추천</span> 영어 검색까지 대응</li>
+          <li>영문 정보(가격·주차·오시는 길)를 정리해 망원·홍대 <b>외국인 검색</b>까지 대응</li>
           <li>망원·홍대 외국인 수요를 <b>플레이스 → 공식 페이지 → 예약</b>으로 연결</li>
         </ul>
         <div class="tags"><span class="tag">채널 확장</span><span class="tag">정보 통일</span></div>
