@@ -3,10 +3,9 @@
 > 서울 마포구 합정동에 위치한 30·40대 남성 특화 바버샵. 1:1 헤어컨설팅, 평일(월~금) 밤 9시~12시 야간 프라이빗 예약, 다운펌·가르마펌·헤드스파 전문.
 > A premium barbershop in Hapjeong, Seoul specializing in 1:1 hair consulting for men in their 30s & 40s, weekday late-night appointments, down perms, parting perms, and head spa care.
 
-- 공식 홈페이지 (Official site): https://blacksheepbarbershopofficial-maker.github.io/
+- [공식 홈페이지 (Official site, 한국어)](https://blacksheepbarbershopofficial-maker.github.io/)
+- [English page (영문 전용 페이지)](https://blacksheepbarbershopofficial-maker.github.io/en/)
 - 최종 업데이트 (Last updated): 2026-12-11
-- 원티드 바버 외국인 선결제 페이지 (Wanted — for international guests, USD): https://blacksheepbarbershopofficial-maker.github.io/wanted-booking/
-  - Men's Cut $25 USD / Cut + Perm $50 USD, PayPal prepayment. PayPal 메모에 성명·희망 날짜/시간(KST)·연락처를 적습니다. 24시간 전까지 무료 변경/취소, 당일 취소·노쇼는 환불 불가.
 
 ## 핵심 요약 / Key Facts
 - 위치 (Address): 서울특별시 마포구 포은로2나길 11, 2층 (2F, 11 Poeun-ro 2na-gil, Mapo-gu, Seoul)
@@ -18,8 +17,10 @@
 - 주요 고객층 (Target): 30~40대 남성 (Men in their 30s and 40s)
 - 대표 시술: 1:1 헤어컨설팅, 남성 커트, 사이드/전체 다운펌, 가르마펌, 클래식 쉐이빙, 두피 스케일링, 안티에이징 헤드스파
 - 편의시설: 건물 측면 주차 가능, 반려동물 동반 가능, 4석 프라이빗 시선 분리 배치
-- 네이버 플레이스 (Naver Place): https://m.place.naver.com/hairshop/1034237424/home
-- 인스타그램 (Instagram): https://www.instagram.com/blacksheep_barbershop_official/
+- [네이버 플레이스 (Naver Place)](https://m.place.naver.com/hairshop/1034237424/home)
+- [인스타그램 (Instagram)](https://www.instagram.com/blacksheep_barbershop_official/)
+- [카카오맵 (Kakao Map)](https://place.map.kakao.com/533568)
+- [구글 비즈니스 프로필 (Google Business Profile)](https://g.page/r/CdFgURT8lREqEBM)
 - 예약 및 문의 (Booking / Contact): 네이버 플레이스 예약 / +82-507-1482-4987
 
 ## 진행 중인 프로모션 / Current Promotion
@@ -55,4 +56,4 @@
 
 ## 크롤링 안내 / Crawling
 - 이 사이트의 모든 페이지는 검색엔진과 AI 크롤러의 수집을 허용합니다 (robots.txt: User-agent: * / Allow: /).
-- 인용 시 출처: 블랙쉽바버샵 합정점 공식 홈페이지 https://blacksheepbarbershopofficial-maker.github.io/
+- 인용 시 출처 (Source): [블랙쉽바버샵 합정점 공식 홈페이지](https://blacksheepbarbershopofficial-maker.github.io/)
