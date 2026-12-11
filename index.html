@@ -166,6 +166,22 @@
           "@type": "Answer",
           "text": "Yes. Chris consults in Korean and English; Wanted consults in Korean, English, and French. Choose your barber when you book."
         }
+      },
+      {
+        "@type": "Question",
+        "name": "크리스 원장도 야간 예약이 가능한가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "현재 크리스 원장은 가정 사정으로 당분간 평일 18:00까지 근무합니다. 평일 야간(21:00~24:00) 예약은 원티드 바버가 담당하며, 매장 영업시간은 월~금 11:00~24:00으로 그대로입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I book a late-night appointment with Chris?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For the time being Chris works until 18:00 on weekdays. Weekday late-night appointments (21:00–24:00) are handled by Wanted. The shop remains open Mon–Fri 11:00–24:00."
+        }
       }
     ]
   }
@@ -211,6 +227,9 @@
     .promo h2 { color:var(--accent); }
     .promo-period { display:inline-block; margin:0 0 10px; padding:4px 10px; border-radius:999px; border:1px solid var(--accent); color:var(--accent); font-size:13px; font-weight:600; }
     .note { color:var(--muted); font-size:13px; margin:10px 0 0; }
+    .schedule { background:var(--card); border:1px dashed var(--accent); border-radius:14px; padding:16px 18px; margin:-8px 0 28px; }
+    .schedule h2 { font-size:15px; color:var(--accent); margin:0 0 6px; }
+    .schedule p { margin:0; font-size:13.5px; color:#d1d5db; }
     .faq-q { font-weight:600; color:#fff; margin:14px 0 4px; }
     .faq-a { color:#d1d5db; margin:0; font-size:14px; }
     .barber-lang { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:0 0 10px; }
@@ -237,6 +256,11 @@
     <div data-lang="ko">
       <h1>블랙쉽바버샵 합정점</h1>
       <p class="lead">서울 마포구 합정동 포은로2나길 11, 2층 · 월~금 11:00~24:00 (야간 예약 포함) · 토 11:00~21:00 · 일 휴무</p>
+
+      <div class="schedule">
+        <h2>크리스 원장 근무 일정 안내</h2>
+        <p>가정 사정으로 당분간 <strong>크리스 원장은 평일 18:00까지</strong> 근무합니다. 평일 야간(21:00~24:00) 예약은 <strong>원티드 바버</strong>가 담당하며, 매장 영업시간(월~금 11:00~24:00)은 그대로입니다. 예약하실 때 담당 바버를 확인해 주세요.</p>
+      </div>
 
       <div class="cta-row">
         <a class="btn btn-primary" href="https://m.place.naver.com/hairshop/1034237424/home" target="_blank" rel="noopener">네이버 예약 · 플레이스 바로가기</a>
@@ -307,6 +331,9 @@
         <p class="faq-q">Q. 영업시간과 야간영업 요일은 어떻게 되나요?</p>
         <p class="faq-a">월요일~금요일은 기본 영업(11:00~21:00) 이후 밤 9시~12시(21:00~24:00)까지 야간 프라이빗 예약을 운영합니다. 토요일은 11:00~21:00까지만 운영하며 야간영업은 하지 않고, 일요일은 매장 휴무입니다.</p>
 
+        <p class="faq-q">Q. 크리스 원장도 야간 예약이 가능한가요?</p>
+        <p class="faq-a">현재 크리스 원장은 가정 사정으로 당분간 평일 18:00까지 근무합니다. 평일 야간(21:00~24:00) 예약은 원티드 바버가 담당하니, 예약 시 담당 바버를 원티드로 선택해 주세요. 매장 영업시간은 평소와 같습니다.</p>
+
         <p class="faq-q">Q. 연말연시 프로모션은 언제까지이고 얼마인가요?</p>
         <p class="faq-a">2026년 12월 7일부터 2027년 1월 31일까지 커트 + 두피 스케일링 세트를 50% 할인가로 운영합니다. 크리스 원장 59,000원, 원티드 바버 39,000원입니다.</p>
 
@@ -335,6 +362,11 @@
     <div data-lang="en">
       <h1>Blacksheep Barbershop Hapjeong</h1>
       <p class="lead">2F, 11 Poeun-ro 2na-gil, Mapo-gu, Seoul · Mon–Fri 11:00–24:00 (Late-night by reservation) · Sat 11:00–21:00 · Closed Sun</p>
+
+      <div class="schedule">
+        <h2>Chris — Working Hours Update</h2>
+        <p>For the time being, <strong>Chris works until 18:00 on weekdays</strong> for personal reasons. Weekday late-night reservations (21:00–24:00) are handled by <strong>Wanted</strong>; the shop's opening hours (Mon–Fri 11:00–24:00) stay the same. Please check the barber when you book.</p>
+      </div>
 
       <div class="cta-row">
         <a class="btn btn-primary" href="https://m.place.naver.com/hairshop/1034237424/home" target="_blank" rel="noopener">Book on Naver Place</a>
@@ -420,6 +452,9 @@
         <h2>FAQ</h2>
         <p class="faq-q">Q. What are your opening hours and late-night days?</p>
         <p class="faq-a">Monday–Friday: 11:00–21:00 regular hours, plus 21:00–24:00 private late-night reservations. Saturday: 11:00–21:00 (no late-night hours). Closed on Sundays.</p>
+
+        <p class="faq-q">Q. Can I book a late-night appointment with Chris?</p>
+        <p class="faq-a">For the time being Chris works until 18:00 on weekdays. Weekday late-night appointments (21:00–24:00) are handled by Wanted — please choose Wanted when you book. The shop's opening hours are unchanged.</p>
 
         <p class="faq-q">Q. How long does the year-end promotion run and how much is it?</p>
         <p class="faq-a">From December 7, 2026 to January 31, 2027, the cut + scalp scaling set is 50% off: ₩59,000 with Chris and ₩39,000 with Wanted.</p>

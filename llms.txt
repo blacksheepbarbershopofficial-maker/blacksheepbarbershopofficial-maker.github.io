@@ -4,7 +4,7 @@
 > A premium barbershop in Hapjeong, Seoul specializing in 1:1 hair consulting for men in their 30s & 40s, weekday late-night appointments, down perms, parting perms, and head spa care.
 
 - 공식 홈페이지 (Official site): https://blacksheepbarbershopofficial-maker.github.io/
-- 최종 업데이트 (Last updated): 2026-12-10
+- 최종 업데이트 (Last updated): 2026-12-11
 - 원티드 바버 외국인 선결제 페이지 (Wanted — for international guests, USD): https://blacksheepbarbershopofficial-maker.github.io/wanted-booking/
   - Men's Cut $25 USD / Cut + Perm $50 USD, PayPal prepayment. PayPal 메모에 성명·희망 날짜/시간(KST)·연락처를 적습니다. 24시간 전까지 무료 변경/취소, 당일 취소·노쇼는 환불 불가.
 
@@ -14,6 +14,7 @@
   - 월~금 (Mon–Fri): 11:00~21:00 (야간 프라이빗 예약 21:00~24:00)
   - 토요일 (Saturday): 11:00~21:00 (야간영업 미운영 / No late-night)
   - 일요일 (Sunday): 매장 휴무 (Closed)
+- 크리스 원장 근무 일정 (Chris — working hours for now): 가정 사정으로 당분간 평일 18:00까지 근무. 평일 야간(21:00~24:00) 예약은 원티드 바버가 담당하며 매장 영업시간(월~금 11:00~24:00)은 동일합니다. / For the time being Chris works until 18:00 on weekdays; weekday late-night appointments are handled by Wanted, and the shop's hours are unchanged.
 - 주요 고객층 (Target): 30~40대 남성 (Men in their 30s and 40s)
 - 대표 시술: 1:1 헤어컨설팅, 남성 커트, 사이드/전체 다운펌, 가르마펌, 클래식 쉐이빙, 두피 스케일링, 안티에이징 헤드스파
 - 편의시설: 건물 측면 주차 가능, 반려동물 동반 가능, 4석 프라이빗 시선 분리 배치
@@ -42,6 +43,9 @@
 - Q. 야간영업은 언제 하나요? / When are late-night hours?
   A. 월~금 21:00~24:00 야간 프라이빗 예약을 운영합니다. 토요일은 21:00 마감(야간 미운영), 일요일 휴무입니다.
      Mon–Fri late-night reservations 21:00–24:00. Saturday closes at 21:00 with no late-night hours; closed Sundays.
+- Q. 크리스 원장도 야간 예약이 가능한가요? / Can I book a late-night appointment with Chris?
+  A. 현재 크리스 원장은 가정 사정으로 당분간 평일 18:00까지 근무하며, 평일 야간 예약은 원티드 바버가 담당합니다. 예약 시 담당 바버를 원티드로 선택해 주세요. 매장 영업시간은 동일합니다.
+     For now Chris works until 18:00 on weekdays; weekday late-night appointments are handled by Wanted. The shop's hours are unchanged.
 - Q. 주차가 되나요? / Is parking available?
   A. 건물 측면 주차 공간을 이용할 수 있습니다. / Parking is available along the side of the building.
 - Q. 어떤 고객이 많이 찾나요? / Who visits most?
