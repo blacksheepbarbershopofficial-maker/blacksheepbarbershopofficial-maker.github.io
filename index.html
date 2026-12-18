@@ -95,6 +95,16 @@
         "description": "토요일은 야간영업을 운영하지 않습니다 (No late-night hours on Saturday)"
       }
     ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25",
+        "opens": "00:00",
+        "closes": "00:00",
+        "description": "크리스마스 당일 휴무 (Closed on Christmas Day, Fri, Dec 25, 2026). 12/26(토)부터 정상 영업."
+      }
+    ],
     "sameAs": [
       "https://m.place.naver.com/hairshop/1034237424/home",
       "https://www.instagram.com/blacksheep_barbershop_official/",
@@ -135,6 +145,22 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "월요일~금요일은 11:00~21:00 기본 영업 후 21:00~24:00까지 야간 프라이빗 예약을 운영합니다. 토요일은 11:00~21:00까지만 운영(야간영업 미운영)하며, 일요일은 매장 휴무입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "크리스마스 당일(12월 25일)에 영업하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2026년 12월 25일(금) 크리스마스 당일은 매장 휴무입니다. 12월 26일(토)부터 정상 영업합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are you open on Christmas Day (December 25)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Closed on Christmas Day (Fri, Dec 25, 2026). Normal hours resume on Sat, Dec 26."
         }
       },
       {
@@ -249,6 +275,9 @@
     .schedule { background:var(--card); border:1px dashed var(--accent); border-radius:14px; padding:16px 18px; margin:-8px 0 28px; }
     .schedule h2 { font-size:15px; color:var(--accent); margin:0 0 6px; }
     .schedule p { margin:0; font-size:13.5px; color:#d1d5db; }
+    .holiday { background:linear-gradient(135deg,#d4a373,#e8cda8); color:#14110d; border-radius:14px; padding:14px 18px; margin:0 0 16px; }
+    .holiday h2 { font-size:15px; color:#14110d; margin:0 0 4px; }
+    .holiday p { margin:0; font-size:14px; font-weight:600; line-height:1.55; }
     .faq-q { font-weight:600; color:#fff; margin:14px 0 4px; }
     .faq-a { color:#d1d5db; margin:0; font-size:14px; }
     .barber-lang { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:0 0 10px; }
@@ -275,6 +304,11 @@
     <div data-lang="ko" lang="ko">
       <h1>블랙쉽바버샵 합정점</h1>
       <p class="lead">서울 마포구 합정동 포은로2나길 11, 2층 · 월~금 11:00~24:00 (야간 예약 포함) · 토 11:00~21:00 · 일 휴무</p>
+
+      <div class="holiday">
+        <h2>크리스마스 당일 휴무 안내</h2>
+        <p>2026년 12월 25일(금) 크리스마스 당일은 매장 휴무입니다. (12/26 토요일부터 정상 영업)</p>
+      </div>
 
       <div class="schedule">
         <h2>크리스 원장 근무 일정 안내</h2>
@@ -349,6 +383,9 @@
         <p class="faq-q">Q. 영업시간과 야간영업 요일은 어떻게 되나요?</p>
         <p class="faq-a">월요일~금요일은 기본 영업(11:00~21:00) 이후 밤 9시~12시(21:00~24:00)까지 야간 프라이빗 예약을 운영합니다. 토요일은 11:00~21:00까지만 운영하며 야간영업은 하지 않고, 일요일은 매장 휴무입니다.</p>
 
+        <p class="faq-q">Q. 크리스마스 당일(12월 25일)에 영업하나요?</p>
+        <p class="faq-a">2026년 12월 25일(금) 크리스마스 당일은 매장 휴무입니다. 12월 26일(토)부터 정상 영업합니다.</p>
+
         <p class="faq-q">Q. 크리스 원장도 야간 예약이 가능한가요?</p>
         <p class="faq-a">현재 크리스 원장은 가정 사정으로 당분간 평일 18:00까지 근무합니다. 평일 야간(21:00~24:00) 예약은 원티드 바버가 담당하니, 예약 시 담당 바버를 원티드로 선택해 주세요. 매장 영업시간은 평소와 같습니다.</p>
 
@@ -371,7 +408,7 @@
           <li><strong>상호</strong>: 블랙쉽바버샵 합정점 (Blacksheep Barbershop)</li>
           <li><strong>주소</strong>: 서울특별시 마포구 포은로2나길 11, 2층 (합정동 435-19)</li>
           <li><strong>지하철</strong>: 합정역 8번 출구 약 603m / 망원역 도보 약 7분</li>
-          <li><strong>영업시간</strong>: 월~금 11:00~21:00 (야간 예약 21:00~24:00) / 토 11:00~21:00 / 일 휴무</li>
+          <li><strong>영업시간</strong>: 월~금 11:00~21:00 (야간 예약 21:00~24:00) / 토 11:00~21:00 / 일 휴무 / 12/25(금) 크리스마스 휴무</li>
           <li><strong>전화</strong>: 0507-1482-4987</li>
         </ul>
       </section>
@@ -380,6 +417,11 @@
     <div data-lang="en" lang="en">
       <h2 class="hero-title">Blacksheep Barbershop Hapjeong</h2>
       <p class="lead">2F, 11 Poeun-ro 2na-gil, Mapo-gu, Seoul · Mon–Fri 11:00–24:00 (Late-night by reservation) · Sat 11:00–21:00 · Closed Sun</p>
+
+      <div class="holiday">
+        <h2>Christmas Day Closure</h2>
+        <p>Closed on Christmas Day (Fri, Dec 25, 2026). Normal hours resume on Sat, Dec 26.</p>
+      </div>
 
       <div class="schedule">
         <h2>Chris — Working Hours Update</h2>
@@ -460,6 +502,9 @@
         <p class="faq-q">Q. What are your opening hours and late-night days?</p>
         <p class="faq-a">Monday–Friday: 11:00–21:00 regular hours, plus 21:00–24:00 private late-night reservations. Saturday: 11:00–21:00 (no late-night hours). Closed on Sundays.</p>
 
+        <p class="faq-q">Q. Are you open on Christmas Day (December 25)?</p>
+        <p class="faq-a">Closed on Christmas Day (Fri, Dec 25, 2026). Normal hours resume on Sat, Dec 26.</p>
+
         <p class="faq-q">Q. Can I book a late-night appointment with Chris?</p>
         <p class="faq-a">For the time being Chris works until 18:00 on weekdays. Weekday late-night appointments (21:00–24:00) are handled by Wanted — please choose Wanted when you book. The shop's opening hours are unchanged.</p>
 
@@ -482,7 +527,7 @@
           <li><strong>Name</strong>: Blacksheep Barbershop Hapjeong (블랙쉽바버샵 합정점)</li>
           <li><strong>Address</strong>: 2F, 11 Poeun-ro 2na-gil, Mapo-gu, Seoul (Hapjeong-dong 435-19)</li>
           <li><strong>Subway</strong>: Hapjeong Station Exit 8 (~603m) / Mangwon Station (~7 min walk)</li>
-          <li><strong>Hours</strong>: Mon–Fri 11:00–21:00 (Late-night 21:00–24:00) / Sat 11:00–21:00 / Sun Closed</li>
+          <li><strong>Hours</strong>: Mon–Fri 11:00–21:00 (Late-night 21:00–24:00) / Sat 11:00–21:00 / Sun Closed / Closed on Christmas Day (Fri, Dec 25, 2026)</li>
           <li><strong>Phone</strong>: +82 507-1482-4987</li>
         </ul>
       </section>
