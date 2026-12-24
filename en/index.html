@@ -83,6 +83,14 @@
         "opens": "00:00",
         "closes": "00:00",
         "description": "Closed on Christmas Day (Fri, Dec 25, 2026). Normal hours resume Sat, Dec 26."
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2027-01-01",
+        "validThrough": "2027-01-01",
+        "opens": "00:00",
+        "closes": "00:00",
+        "description": "Closed on New Year's Day (Fri, Jan 1, 2027). Open as usual from Sat, Jan 2."
       }
     ],
     "sameAs": [
@@ -144,6 +152,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Closed on Christmas Day (Fri, Dec 25, 2026). Normal hours resume on Sat, Dec 26."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are you open on New Year's Day (January 1)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Closed on New Year's Day (Fri, Jan 1, 2027). Open as usual from Sat, Jan 2."
         }
       },
       {
@@ -251,9 +267,14 @@
     <h1>Blacksheep Barbershop Hapjeong</h1>
     <p class="lead">2F, 11 Poeun-ro 2na-gil, Mapo-gu, Seoul · Mon–Fri 11:00–24:00 (late-night by reservation) · Sat 11:00–21:00 · Closed Sun</p>
 
-    <div class="holiday">
+    <div class="holiday" data-holiday="2026-12-25">
       <h2>Christmas Day Closure</h2>
       <p>Closed on Christmas Day (Fri, Dec 25, 2026). Normal hours resume on Sat, Dec 26.</p>
+    </div>
+
+    <div class="holiday holiday-newyear" data-holiday="2027-01-01">
+      <h2>New Year's Day Closure</h2>
+      <p>Closed on New Year's Day (Fri, Jan 1, 2027). Open as usual from Sat, Jan 2.</p>
     </div>
 
     <div class="schedule">
@@ -339,6 +360,9 @@
       <p class="faq-q">Q. Are you open on Christmas Day (December 25)?</p>
       <p class="faq-a">Closed on Christmas Day (Fri, Dec 25, 2026). Normal hours resume on Sat, Dec 26.</p>
 
+      <p class="faq-q">Q. Are you open on New Year's Day (January 1)?</p>
+      <p class="faq-a">Closed on New Year's Day (Fri, Jan 1, 2027). Open as usual from Sat, Jan 2.</p>
+
       <p class="faq-q">Q. Can I book a late-night appointment with Chris?</p>
       <p class="faq-a">For the time being Chris works until 18:00 on weekdays. Weekday late-night appointments (21:00–24:00) are handled by Wanted — please choose Wanted when you book. The shop's opening hours are unchanged.</p>
 
@@ -364,7 +388,7 @@
         <li><strong>Name</strong>: Blacksheep Barbershop Hapjeong (블랙쉽바버샵 합정점)</li>
         <li><strong>Address</strong>: 2F, 11 Poeun-ro 2na-gil, Mapo-gu, Seoul (Hapjeong-dong 435-19)</li>
         <li><strong>Subway</strong>: Hapjeong Station Exit 8 (~603 m) / Mangwon Station (~7 min walk)</li>
-        <li><strong>Hours</strong>: Mon–Fri 11:00–21:00 (late-night 21:00–24:00 by reservation) / Sat 11:00–21:00 / Sun closed / Closed on Christmas Day (Fri, Dec 25, 2026)</li>
+        <li><strong>Hours</strong>: Mon–Fri 11:00–21:00 (late-night 21:00–24:00 by reservation) / Sat 11:00–21:00 / Sun closed / Closed on Christmas Day (Fri, Dec 25, 2026) / Closed on New Year's Day (Fri, Jan 1, 2027)</li>
         <li><strong>Languages</strong>: Korean, English (Chris &amp; Wanted) · French (Wanted)</li>
         <li><strong>Phone</strong>: +82 507-1482-4987</li>
       </ul>
